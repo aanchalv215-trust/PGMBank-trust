@@ -1,0 +1,307 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registeredapplicant.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registeredapplicant.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registredapplicantlogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registredapplicantlogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registerapplicantdashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registerapplicantdashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registeredapplicant.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registeredapplicant.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registredapplicantlogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registredapplicantlogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registerapplicantdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registerapplicantdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registeredapplicantsdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registeredapplicantsdashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\registeredapplicantsdashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\registeredapplicantsdashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\applicationfornewunit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\applicationfornewunit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\applicationfornewunit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\applicationfornewunit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\loaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\loaderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\util\\appconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\util\\appconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\homedashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\homedashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|c:\\users\\sahil\\source\\repos\\pmegpcustomerbank\\pmegpcustomerbank\\homedashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DDB90F50-2452-4673-9080-CE852420BC5D}|PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank.csproj|solutionrelative:pmegpcustomerbank\\homedashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sahil\\.nuget\\packages\\communitytoolkit.maui\\9.1.0\\ReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 277,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\App.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\App.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\App.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T17:57:55.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisteredApplicant.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicant.xaml.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegisteredApplicant.xaml.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicant.xaml.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegisteredApplicant.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:51:24.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistredApplicantLogin.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T07:09:57.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisteredApplicant.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicant.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegisteredApplicant.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicant.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegisteredApplicant.xaml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T07:34:38.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\AppShell.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\AppShell.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T07:42:29.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterApplicantDashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml",
+              "ViewState": "AgIAAOQBAAAAAAAAAAAwwOwBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T17:48:15.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistredApplicantLogin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegistredApplicantLogin.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:51:36.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterApplicantDashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegisterApplicantDashboard.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:49:54.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisteredApplicantsDashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T12:27:02.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisteredApplicantsDashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\RegisteredApplicantsDashboard.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T12:26:54.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationForNewUnit.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T07:05:32.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationForNewUnit.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\ApplicationForNewUnit.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T12:19:38.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppConstants.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\Util\\AppConstants.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\Util\\AppConstants.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\Util\\AppConstants.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\Util\\AppConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:30:00.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoaderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\LoaderPage.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\LoaderPage.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\LoaderPage.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\LoaderPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T09:54:19.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Homedashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\Homedashboard.xaml.cs",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\Homedashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\Homedashboard.xaml.cs",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\Homedashboard.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T07:04:15.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Homedashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\Homedashboard.xaml",
+              "RelativeDocumentMoniker": "PMEGPCUSTOMERBank\\Homedashboard.xaml",
+              "ToolTip": "C:\\Users\\sahil\\source\\repos\\PMEGPCUSTOMERBank\\PMEGPCUSTOMERBank\\Homedashboard.xaml",
+              "RelativeToolTip": "PMEGPCUSTOMERBank\\Homedashboard.xaml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAACoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T07:02:13.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\sahil\\.nuget\\packages\\communitytoolkit.maui\\9.1.0\\ReadMe.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\communitytoolkit.maui\\9.1.0\\ReadMe.txt",
+              "ToolTip": "C:\\Users\\sahil\\.nuget\\packages\\communitytoolkit.maui\\9.1.0\\ReadMe.txt",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\communitytoolkit.maui\\9.1.0\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-24T07:09:09.823Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
